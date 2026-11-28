@@ -37,7 +37,7 @@ My goal is to become a strong **Software Engineer** by building real-world proje
 ```text
 DSA                  ███████░░░  70%
 OOP                  ███████░░░  70%
-Python               ███████░░░  70%
+C++                  ███████░░░  70%
 C                    ██████░░░░  60%
 Software Engineering █████░░░░░  50%
 ```
